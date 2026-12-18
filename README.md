@@ -1,5 +1,19 @@
-# Event Ticket System
+<h1 align="center" > Event Ticket System </h1>
+<p align="center">
+<img  width="150" height="150" src="/public/icon.png">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,prisma" alt="Technology Stack" />
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/NextAuth.js-000000?style=for-the-badge&logo=auth0&logoColor=white" />
+  <img src="https://img.shields.io/badge/bcryptjs-4A90E2?style=for-the-badge&logo=letsencrypt&logoColor=white" />
+  <img src="https://img.shields.io/badge/QR_Code-2496ED?style=for-the-badge&logo=qrcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/html5--qrcode-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/jsPDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white" />
+</p>
 A web-based event ticket management application that allows administrators and staff to manage event tickets, track payments, and verify participant entry using QR codes.
 
 ## Features
