@@ -30,21 +30,6 @@ A web-based event ticket management application that allows administrators and s
 - Maintain activity and audit logs.
 - Manage multiple event categories.
 
-## Technologies Used
-
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- PostgreSQL
-- Prisma ORM
-- NextAuth.js
-- bcryptjs
-- QR Code
-- html5-qrcode
-- jsPDF
-- Zod
-
 ## Getting Started
 
 ### Prerequisites
